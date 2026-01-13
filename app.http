@@ -1,0 +1,32 @@
+
+GET http://localhost:3000/players/
+content-type: application/json
+
+
+POST http://localhost:3000/players/
+content-type: application/json
+
+{
+  "playerName": "Vishal",
+  "jerseyNumber": 17,
+  "role": "Bowler"
+}
+
+
+GET http://localhost:3000/players/1/
+content-type: application/json
+
+
+
+
+PUT http://localhost:3000/1/
+content-type: application/json
+{
+  "playerName": "Maneesh",
+  "jerseyNumber": 54,
+  "role": "All-rounder"
+}
+
+
+delete http://localhost:3000/1/
+content-type: application/json
